@@ -267,6 +267,7 @@ These outputs were subsequently integrated into the collaborative
 Web GIS application as regional information panels.
 
 ---
+
 ## System Architecture
 
 The collaborative application integrates desktop GIS processing, spatial databases, geospatial web services and interactive web mapping.
@@ -275,11 +276,100 @@ The collaborative application integrates desktop GIS processing, spatial databas
 flowchart TD
     A[National Geospatial Datasets] --> B[QGIS Data Processing]
     B --> C[Forest Cover Layers]
+    B --> J[Regional Spatial Analysis]
     C --> D[Vector Tile Preparation]
     C --> E[PostgreSQL and PostGIS]
     D --> F[Martin Vector Tile Server]
     E --> G[GeoServer]
+    F --> H[Interactive Leaflet Web GIS]
+    G --> H
+    J --> K[Regional Maps and Infographics]
+    K --> H
+    H --> I[Interactive Forest Cover Information Platform]
 ```
+
+The architecture illustrates how spatial data processing, regional analysis, database services and web mapping were combined within the collaborative project.
+
+---
+
+## Final Web GIS Application Showcase
+
+### Final Product
+
+The final outcome of this collaborative project was an interactive Web GIS application designed to explore forest cover changes across New Zealand.
+
+The application integrates multi-temporal forest cover datasets, regional forestry statistics, thematic maps, historical land use information and regional infographics into a unified interactive mapping platform.
+
+### Key Application Features
+
+| No. | Functionality | Description |
+|:---:|---|---|
+| 1 | Regional Context | Displays regional forest maps, forestry statistics and infographics within a dedicated sidebar. |
+| 2 | Interactive Map Interface | Supports interactive map panning and zooming. |
+| 3 | Forest Loss and Gain Analysis | Identifies and visualises areas of forest cover loss and gain across selected time periods. |
+| 4 | Forest Type Classification | Distinguishes major forest types and associated vegetation classes using LCDB classifications. |
+| 5 | Geographic Search | Enables users to locate specific geographic areas of interest. |
+| 6 | Detailed Land Use Information | Provides historical land use information through interactive feature pop-ups. |
+| 7 | Temporal Forest Cover Visualisation | Supports forest cover comparison across 1996, 2001, 2008, 2012 and 2018. |
+| 8 | Minimap | Provides geographical context and assists with map orientation. |
+| 9 | Historical Forest Map Viewer | Presents historical forest cover maps for the Pre-Māori period, 1840 and 2005, sourced from Te Ara. |
+
+### Application Interface and Functional Demonstration
+
+The following selected extracts from the collaborative project report demonstrate the final Web GIS application and its interactive functionality.
+
+![Web GIS Application Demonstration 1](images/report%201.png)
+
+![Web GIS Application Demonstration 2](images/report%202.png)
+
+![Web GIS Application Demonstration 3](images/report%203.png)
+
+![Web GIS Application Demonstration 4](images/report%204.png)
+
+### Integration of My Individual GIS Contributions
+
+My independently produced spatial datasets, forest cover maps, regional forestry analysis and infographics provided the geospatial and analytical content integrated into the final Web GIS application.
+
+The interactive web application and programming components were developed by my IT-specialised teammate.
+
+This final product demonstrates how geospatial research, spatial analysis and cartographic visualisation can be transformed into an interactive environmental information platform through interdisciplinary collaboration.
+
+---
+
+## Project Outcomes
+
+The project successfully delivered:
+
+- Multi-temporal forest cover datasets covering five study years.
+- Consistent forest cover classification and thematic mapping.
+- Regional forestry research and spatial analysis.
+- A collection of forestry maps and infographics covering all 16 regions of New Zealand.
+- An interactive Web GIS application integrating spatial datasets and regional information.
+- Technical documentation and a collaborative project presentation.
+
+### Professional Skills Demonstrated
+
+- Geospatial Data Collection and Integration
+- QGIS Spatial Data Processing
+- Land Cover Classification
+- Temporal Spatial Analysis
+- Environmental and Forestry Research
+- GIS Mapping and Cartographic Design
+- Statistical Analysis and Data Visualisation
+- Adobe Photoshop Infographic Design
+- Web GIS Data Integration
+- Technical Documentation
+- Interdisciplinary Collaboration
+
+---
+
+## Project Scope and Limitations
+
+The application was developed as an academic group project and deployed within the university's server environment.
+
+This repository presents selected project outcomes and individual GIS contributions rather than a publicly hosted operational application.
+
+The regional statistics and forestry forecasts reflect the datasets and publications available during the project period.
 
 ---
 
@@ -287,4 +377,17 @@ flowchart TD
 
 The full academic project report and original group presentation video are available upon request for recruitment and professional assessment purposes.
 
-This repository focuses on my individual contributions to the group project.
+Internal server configurations, authentication credentials and private supporting materials are not included in this public repository.
+
+---
+
+## Acknowledgements
+
+This project was completed as a three-member collaborative academic project at Massey University in 2025.
+
+My individual responsibilities focused on geospatial research, spatial data processing, spatial analysis, GIS mapping and regional infographic production.
+
+The final Web GIS application represents the combined contributions of the project team.
+
+---
+---
