@@ -179,6 +179,94 @@ Land cover classification and reclassification supported consistent mapping acro
 
 ---
 
+## GIS Data Processing and Spatial Analysis
+
+I independently prepared and processed national forest cover
+datasets using QGIS, supporting temporal forest cover analysis
+and regional spatial visualisation across New Zealand.
+
+### Technical Processes
+
+- Geospatial data collection and integration
+- LCDB v5.0 attribute data management
+- Forest cover classification and reclassification
+- Multi-temporal spatial layer preparation
+- Indigenous and exotic forest mapping
+- Regional boundary and forest distribution analysis
+
+### QGIS Processing and Mapping Outputs
+
+![QGIS Forest Cover Layers](images/QGIS%20Layers.png)
+
+*Figure 1. Forest cover data processing and spatial layer preparation in QGIS.*
+
+![QGIS Spatial Mapping](images/QGIS%20Layers%202.png)
+
+*Figure 2. Forest cover mapping and geospatial visualisation in QGIS.*
+
+---
+
+## Regional Forestry Analysis and Visualisation
+
+I independently conducted regional forestry research,
+spatial analysis, thematic mapping and infographic design
+across all 16 regions of New Zealand.
+
+The regional information products integrate geospatial
+datasets, forestry statistics, ecological research and
+cartographic visualisation.
+
+### Analytical Components
+
+- Regional forest cover distribution
+- Indigenous and exotic forest classification
+- Forest species composition
+- Regional forest cover statistics
+- Plantation forest age structure
+- Wood availability forecast interpretation
+- Mānuka and kānuka vegetation distribution
+- Broadleaved indigenous hardwood coverage
+
+### Regional Infographic Production
+
+QGIS mapping outputs were combined with environmental
+research and forestry statistics using Adobe Photoshop
+to create consistent regional information products.
+
+![Regional Infographic Collection](images/photoshop%20%E6%89%80%E6%9C%89%E5%9C%B0%E5%8C%BA%E5%9B%BE%E9%9B%86.png)
+
+*Figure 3. Regional forestry maps and infographics independently produced during the project.*
+
+### Selected Regional Infographics
+
+The following examples represent three of the 16 regional
+forestry infographics I independently produced.
+
+| Northland | Taranaki | Tasman |
+|:---:|:---:|:---:|
+| [![Northland](images/Northland.jpg)](images/Northland.jpg) | [![Taranaki](images/Taranaki.jpg)](images/Taranaki.jpg) | [![Tasman](images/Tasman.jpg)](images/Tasman.jpg) |
+
+*Click each infographic to view the full-size image.*
+
+### Data Sources
+
+- New Zealand Land Cover Database (LCDB v5.0)
+- National Exotic Forest Description (NEFD)
+- Wood Availability Forecasts (WAF)
+- Department of Conservation (DOC)
+- Ministry for Primary Industries (MPI)
+- Regional forestry publications and ecological literature
+
+### Individual Contribution
+
+All 16 regional forest maps and infographics were independently
+produced by me, from preliminary research and spatial data
+processing to cartographic design and information visualisation.
+
+These outputs were subsequently integrated into the collaborative
+Web GIS application as regional information panels.
+
+---
 ## System Architecture
 
 The collaborative application integrates desktop GIS processing, spatial databases, geospatial web services and interactive web mapping.
