@@ -191,18 +191,12 @@ flowchart TD
     C --> E[PostgreSQL and PostGIS]
     D --> F[Martin Vector Tile Server]
     E --> G[GeoServer]
-    F --> H[Apache Web Server]
-    G --> H
-    H --> I[Leaflet Web GIS Application]
-    I --> J[Interactive Maps and Regional Information]
+```
 
 ---
 
 ## Supporting Materials
 
-The full academic project report and original group presentation
-video are available upon request for recruitment and professional
-assessment purposes.
+The full academic project report and original group presentation video are available upon request for recruitment and professional assessment purposes.
 
-This repository focuses on my individual contributions to the
-group project.
+This repository focuses on my individual contributions to the group project.
